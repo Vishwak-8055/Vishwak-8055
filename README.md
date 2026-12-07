@@ -2,7 +2,7 @@
 
 ![Vishwak Teja Ravula — The Intelligence Lab](assets/hero.svg)
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore-087ea4?style=for-the-badge)](https://vishwak-8055.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0969da?style=for-the-badge)](https://www.linkedin.com/in/vishwakteja9999/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore-087ea4?style=for-the-badge)](https://vishwak-teja-portfolio.netlify.app) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0969da?style=for-the-badge)](https://www.linkedin.com/in/vishwakteja9999/)
 
 </div>
 
